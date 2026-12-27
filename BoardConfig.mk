@@ -73,3 +73,10 @@ include vendor/samsung/e3q/BoardConfigVendor.mk
 # soong config vars (used by vendor/lineage generated_kernel_includes).
 include vendor/lineage/config/BoardConfigKernel.mk
 include vendor/lineage/config/BoardConfigSoong.mk
+
+# The evo base soong kati export misses the adsprpc rc prebuilt module
+# (vendor.qti.audio-adsprpc-service.rc). It is in the soong graph +
+# installed via audioadsprpcd required. Bypass the kati check.
+# board_config.mk resets BUILD_BROKEN_* before BoardConfig, so this
+# (BoardConfig) is the only place that works.
+BUILD_BROKEN_MISSING_REQUIRED_MODULES := true
