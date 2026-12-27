@@ -71,8 +71,8 @@ include vendor/samsung/e3q/BoardConfigVendor.mk
 
 # Include the LineageOS kernel build config and export the kernel
 # soong config vars (used by vendor/lineage generated_kernel_includes).
-include vendor/lineage/config/BoardConfigKernel.mk
-include vendor/lineage/config/BoardConfigSoong.mk
+include vendor/rr/config/BoardConfigKernel.mk
+include vendor/rr/config/BoardConfigSoong.mk
 
 # The evo base soong kati export misses the adsprpc rc prebuilt module
 # (vendor.qti.audio-adsprpc-service.rc). It is in the soong graph +
