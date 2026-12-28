@@ -29,7 +29,7 @@ PRODUCT_MANUFACTURER := Samsung
 PRODUCT_GMS_CLIENTID_BASE := android-samsung
 # Sign the build with the release (platform) keys. The build
 # flavor stays userdebug.
-PRODUCT_DEFAULT_DEV_CERTIFICATE := vendor/lineage-priv/platform
+PRODUCT_DEFAULT_DEV_CERTIFICATE := vendor/evolution-priv/platform
 
 # The evo base soong kati export misses the adsprpc rc prebuilt module
 # (it is in the soong graph + installed via audioadsprpcd required).
