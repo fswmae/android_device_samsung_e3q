@@ -132,30 +132,30 @@
          array. The brightness values must be non-negative and non-decreasing. This must be
          overridden in platform specific overlays -->
     <integer-array name="config_autoBrightnessDisplayValuesNits">
-        <item>11</item>
-        <item>15</item>
-        <item>22</item>
-        <item>26</item>
-        <item>31</item>
-        <item>35</item>
+        <item>14</item>
+        <item>20</item>
+        <item>29</item>
+        <item>34</item>
+        <item>40</item>
         <item>46</item>
-        <item>62</item>
-        <item>79</item>
-        <item>88</item>
-        <item>93</item>
-        <item>99</item>
-        <item>111</item>
-        <item>130</item>
-        <item>200</item>
-        <item>400</item>
-        <item>600</item>
-        <item>800</item>
-        <item>1000</item>
-        <item>1200</item>
-        <item>1400</item>
-        <item>1600</item>
-        <item>1800</item>
-        <item>2000</item>
+        <item>60</item>
+        <item>81</item>
+        <item>103</item>
+        <item>114</item>
+        <item>121</item>
+        <item>129</item>
+        <item>144</item>
+        <item>169</item>
+        <item>260</item>
+        <item>520</item>
+        <item>780</item>
+        <item>1040</item>
+        <item>1300</item>
+        <item>1560</item>
+        <item>1820</item>
+        <item>2080</item>
+        <item>2340</item>
+        <item>2450</item>
         <item>2450</item>
         <item>2450</item>
         <item>2450</item>
