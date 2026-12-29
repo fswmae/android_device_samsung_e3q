@@ -6,4 +6,5 @@
 
 PRODUCT_MAKEFILES := \
     $(LOCAL_DIR)/lineage_e3q.mk \
-    $(LOCAL_DIR)/infinity_e3q.mk
+    $(LOCAL_DIR)/infinity_e3q.mk \
+    $(LOCAL_DIR)/superior_e3q.mk

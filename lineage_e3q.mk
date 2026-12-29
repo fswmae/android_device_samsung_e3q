@@ -21,3 +21,11 @@ PRODUCT_MODEL := SM-S928B
 PRODUCT_MANUFACTURER := Samsung
 
 PRODUCT_GMS_CLIENTID_BASE := android-samsung
+
+# Release-keys signing (the recipe cert set) + debuggable/unsecured ADB
+# (the product partition wins at runtime) + the GMS variant hook
+# (vendor/gms = the osm1019 GMS repo, staged by the setup).
+PRODUCT_DEFAULT_DEV_CERTIFICATE := vendor/lineage-priv/platform
+PRODUCT_PRODUCT_PROPERTIES += \
+    ro.adb.secure=0 \
+    ro.debuggable=1
