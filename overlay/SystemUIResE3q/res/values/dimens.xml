@@ -21,4 +21,11 @@
     <!-- Pixel pitch of the device. um/px -->
     <item name="pixel_pitch" format="float" type="dimen">50.69</item>
 
+
+    <!-- Match the keyguard carrier text margin (16dp) on the start side only.
+         With the rounded corners disabled (rounded_corner_content_padding = 0),
+         the 4dp default put the status bar clock too close to the left edge.
+         The end side keeps the 4dp default (right icons were fine). -->
+    <dimen name="status_bar_padding_start">16dp</dimen>
+
 </resources>
